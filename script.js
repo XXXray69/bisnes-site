@@ -1,8 +1,8 @@
 const contacts = {
-  telegram: '@your_dev',
-  phone: '+7 999 123-45-67',
-  email: 'hello@example.ru',
-  max: '@your_max'
+  telegram: '@DevLaunch64',
+  phone: '+7 960 342-07-60',
+  email: 'vektor-nst@yandex.ru',
+  max: 'По номеру телефона'
 };
 
 const stack = ['Python', 'Java', 'C / C++', 'PHP', 'JS', 'HTML / CSS', 'MySQL', 'Telegram', 'ВКонтакте', 'MAX', 'CRM', 'Google Sheets'];
